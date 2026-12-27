@@ -12,7 +12,11 @@ changelog says when and how to migrate.
 
 - **Base image with the current Debian fixes:** OpenSSL 3.5.10 and glibc
   2.41-12+deb13u6. The 0.3.2 image has four high findings with a fix; this
-  one has none. No change in rupta itself.
+  one has none.
+- **lettre 0.11.27, serde_json 1.0.157, curve25519-dalek 5.1.1.** Fixes the
+  advisories published since 0.3.2: SMTP command and header injection through
+  line breaks, a stack overflow on nested JSON, and a wrong result in the
+  AVX-512 backend of the curve arithmetic.
 
 ## [0.3.2] - 2026-11-25
 
