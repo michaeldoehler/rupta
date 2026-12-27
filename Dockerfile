@@ -42,7 +42,7 @@ RUN --mount=type=cache,target=/usr/local/cargo/registry \
 #    util-linux, PAM, perl, ncurses and gzip, with unfixed CVEs a scanner
 #    reports against the image. uid 10001 as before, so existing /data
 #    volumes stay readable.
-FROM gcr.io/distroless/cc-debian13:nonroot@sha256:532c7a94f9e96ba9db75eb9388f4227751131c7cb0a411d1a8521af4096135de
+FROM gcr.io/distroless/cc-debian13:nonroot@sha256:147226966a55b5d45e282d5c504872f2b0abcc2ef2a3a7eba44f8e175f872bdd
 COPY --from=server --chown=10001:10001 /data-skel /data
 COPY --from=server /usr/local/bin/rupta /usr/local/bin/rupta
 USER 10001:10001

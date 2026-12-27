@@ -131,7 +131,7 @@ if command -v php >/dev/null && command -v composer >/dev/null; then
   mkdir -p "$SDK_DIR/php"
   if [ ! -d "$SDK_DIR/php/vendor/sentry/sentry" ]; then
     log "installing the PHP SDK"
-    (cd "$SDK_DIR/php" && composer require --quiet --no-interaction "sentry/sentry:${PHP_SDK_VERSION:-*}")
+    (cd "$SDK_DIR/php" && composer require --quiet --no-interaction "sentry/sentry:${PHP_SDK_VERSION:-^4.37}")
   fi
   cp "$EXAMPLES/php.php" "$SDK_DIR/php/"
   log "running the PHP SDK example"
