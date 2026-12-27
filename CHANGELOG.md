@@ -6,6 +6,14 @@ uses [semantic versioning](https://semver.org/). Before 1.0, minor versions
 may change the API, the configuration and the storage format; the
 changelog says when and how to migrate.
 
+## [0.3.3] - 2026-12-27
+
+### Security
+
+- **Base image with the current Debian fixes:** OpenSSL 3.5.10 and glibc
+  2.41-12+deb13u6. The 0.3.2 image has four high findings with a fix; this
+  one has none. No change in rupta itself.
+
 ## [0.3.2] - 2026-11-25
 
 ### Security
